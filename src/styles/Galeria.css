@@ -1,0 +1,41 @@
+.galeria-page {
+  padding: 120px 20px 40px;
+  text-align: center;
+}
+
+.galeria-page h2 {
+  margin-bottom: 30px;
+}
+
+/* GRID */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ITEM */
+.galeria-item {
+  background: #111;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.galeria-item:hover {
+  transform: scale(1.05);
+}
+
+.galeria-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.galeria-item p {
+  margin: 10px 0;
+  color: white;
+  font-weight: 600;
+}

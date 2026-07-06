@@ -1,0 +1,60 @@
+/* Fondo portada */
+.portada {
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Contenido centrado */
+.portada-contenido {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.45);
+  padding: 40px 60px;
+  border-radius: 12px;
+}
+
+/* Título */
+.portada-contenido h1 {
+  color: #fff;
+  font-size: 3.5rem;
+  font-weight: 800; /* LETRA GRUESA */
+  margin-bottom: 30px;
+  font-family: "Arial", sans-serif;
+}
+
+/* BOTÓN GRANDE Y CENTRADO */
+.btn-productos {
+  padding: 18px 50px;
+  font-size: 1.4rem;
+  font-weight: 700;
+
+  background-color: transparent; /* TRANSPARENTE */
+  color: #ffffff;
+
+  border: 3px solid #ffffff; /* borde blanco */
+  border-radius: 8px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover elegante */
+.btn-productos:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: scale(1.05);
+}
+
+/* Efecto hover */
+.btn-productos:hover {
+  background-color: #130c07;
+  transform: scale(1.05);
+}
+.btn-productos {
+  margin-top: 50px;
+}

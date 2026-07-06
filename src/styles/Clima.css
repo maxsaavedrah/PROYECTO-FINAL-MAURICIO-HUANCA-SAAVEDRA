@@ -1,0 +1,93 @@
+/* =========================
+   PÁGINA API
+========================= */
+.api-page {
+  width: 100%;
+}
+
+/* =========================
+   PORTADA
+========================= */
+.portada-api {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.portada-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  text-align: center;
+}
+
+.portada-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.portada-overlay p {
+  font-size: 1.3rem;
+}
+
+/* =========================
+   CONTENIDO
+========================= */
+.contenido-api {
+  padding: 80px 20px;
+  background: #f4f4f4;
+}
+
+/* =========================
+   TARJETA CLIMA
+========================= */
+.clima {
+  max-width: 350px;
+  margin: auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #1f1f1f, #3a3a3a);
+  color: white;
+  text-align: center;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.clima img {
+  width: 110px;
+}
+
+.clima p {
+  margin: 6px 0;
+}
+
+.cargando {
+  text-align: center;
+  font-size: 1.2rem;
+}
+/* CLIMA SOBRE LA PORTADA */
+.clima-portada {
+  margin-top: 30px;
+  backdrop-filter: blur(6px);
+  background: rgba(0, 0, 0, 0.65);
+}
+.clima-card {
+  width: 340px;
+  padding: 24px;
+
+  background: rgba(0, 0, 0, 0.55); /* 🔑 TRANSPARENTE */
+  backdrop-filter: blur(6px);
+
+  color: white;
+  text-align: center;
+
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}

@@ -1,0 +1,113 @@
+.testimonios {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  padding: 100px 40px 40px;
+  box-sizing: border-box;
+  gap: 40px;
+  background: #f5f5f5;
+}
+
+/* FORMULARIO */
+.formulario {
+  width: 40%;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.formulario h2 {
+  margin-bottom: 20px;
+}
+
+.formulario input,
+.formulario textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  font-size: 15px;
+}
+
+.formulario button {
+  width: 100%;
+  padding: 12px;
+  background: #c97a3d;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* LISTA */
+.lista {
+  width: 60%;
+  overflow-y: auto;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+.card h4 {
+  margin: 0;
+}
+
+.card small {
+  color: gray;
+}
+
+.acciones {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.acciones button {
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.acciones button:first-child {
+  background: #4caf50;
+  color: white;
+}
+
+.acciones button:last-child {
+  background: #f44336;
+  color: white;
+}
+.testimonios {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  padding: 100px 40px 40px;
+  box-sizing: border-box;
+  gap: 40px;
+
+  /* FONDO */
+  background-image: 
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("../assets/img/fondo.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.formulario,
+.card {
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.lista h2,
+.formulario h2 {
+  color: white;
+}
+.testimonios {
+  background: linear-gradient(135deg, #232222e9, #22140eda);
+}
